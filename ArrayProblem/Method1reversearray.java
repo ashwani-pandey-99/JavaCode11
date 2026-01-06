@@ -1,4 +1,4 @@
-package Arraylist;
+
 
 public class Method1reversearray {
     public static void main(String[] args) {
